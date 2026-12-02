@@ -1,0 +1,81 @@
+{
+  "name": "mix100_flip",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Lật ngang với xác suất 0,5 có thể giúp nhận diện vật thể ở cả hai bên đường.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 68,
+  "labels": "29e14296693e",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 8,
+        "fp": 5,
+        "ap50": 50.2,
+        "recall": 34.8,
+        "precision": 61.5
+      },
+      "car": {
+        "support": 100,
+        "tp": 62,
+        "fp": 21,
+        "ap50": 66.5,
+        "recall": 62.0,
+        "precision": 74.7
+      },
+      "all": {
+        "support": 123,
+        "tp": 70,
+        "fp": 26,
+        "ap50": 58.4,
+        "recall": 56.9,
+        "precision": 72.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 92.3,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 96.2,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

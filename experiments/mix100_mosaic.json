@@ -1,0 +1,14 @@
+{
+  "note": "Mosaic có thể tăng độ đa dạng vị trí và tỷ lệ vật thể so với mix100.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 0.7
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,14 @@
+{
+  "note": "Lật ngang với xác suất 0,5 có thể giúp nhận diện vật thể ở cả hai bên đường.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
